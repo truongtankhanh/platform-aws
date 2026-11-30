@@ -27,7 +27,7 @@
     "@aws-sdk/client-secrets-manager": "^3.1156.0",
     "@eslint/js": "^10.0.1",
     "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
     "aws-cdk": "^2.1146.1",
     "esbuild": "^0.28.2",
